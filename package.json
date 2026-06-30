@@ -1,0 +1,10 @@
+{
+  "name": "custom-badges-plugin",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}
